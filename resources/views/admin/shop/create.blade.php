@@ -62,6 +62,27 @@
                                     placeholder="Enter shop name" value="{{ old('name') }}" required>
                             </div>
 
+                            <!-- Phone -->
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Phone</label>
+                                <input type="text" name="name" id="name" class="form-control form-control-sm"
+                                    placeholder="Enter Phone" value="{{ old('name') }}" required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Email</label>
+                                <input type="text" name="name" id="name" class="form-control form-control-sm"
+                                    placeholder="Enter Email" value="{{ old('name') }}" required>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Address</label>
+                                <input type="text" name="name" id="name" class="form-control form-control-sm"
+                                    placeholder="Enter Address" value="{{ old('name') }}" required>
+                            </div>
+
                             <!-- Shop Image -->
                             <div class="mb-3">
                                 <label for="image" class="form-label">Shop logo</label>
