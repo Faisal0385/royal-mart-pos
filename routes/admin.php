@@ -3,6 +3,7 @@
 use App\Http\Controllers\Backend\AdminController;
 use App\Http\Controllers\Backend\CategoryController;
 use App\Http\Controllers\Backend\DashboardController;
+use App\Http\Controllers\Backend\ShopController;
 use App\Http\Controllers\Backend\SiteSettingController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
@@ -45,6 +46,29 @@ Route::middleware(['auth'])->group(function () {
 
 
 
+## Shop
+Route::get('admin/shop/index',  [ShopController::class, 'index'])->name('admin.shop.index');
+Route::get('admin/shop/create', [ShopController::class, 'create'])->name('admin.shop.create');
+Route::get('admin/shop/edit/{id}', [ShopController::class, 'edit'])->name('admin.shop.edit');
+
+Route::post('admin/shop/store', [ShopController::class, 'store'])->name('admin.shop.store');
+Route::post('admin/shop/update/{id}', [ShopController::class, 'update'])->name('admin.shop.update');
+Route::post('admin/shop/destroy/{id}', [ShopController::class, 'destroy'])->name('admin.shop.destroy');
+
+Route::get('admin/shop/status/toggle/{id}', [ShopController::class, 'toggleStatus'])->name('admin.shop.toggle.status');
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ###################### Frontend Route
 ###################### Frontend Route
@@ -70,5 +94,3 @@ require __DIR__ . '/auth.php';
 ## SiteSetting
 Route::get('/settings/create', [SiteSettingController::class, 'create'])->name('settings.create');
 Route::post('/settings/update', [SiteSettingController::class, 'update'])->name('settings.update');
-
-

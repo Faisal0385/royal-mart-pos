@@ -21,7 +21,7 @@ return new class extends Migration {
             $table->string('address')->nullable();
             $table->string('status')->default(0);
             $table->string('image')->nullable();
-            $table->enum('role', ['admin', 'staff'])->default('staff');
+            $table->enum('global_role', ['owner', 'admin'])->default('owner');
             $table->rememberToken();
             $table->timestamps();
         });

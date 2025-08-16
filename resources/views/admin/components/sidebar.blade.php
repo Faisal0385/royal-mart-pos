@@ -21,7 +21,7 @@
             </a>
         </li>
         <li>
-            <a href="{{ route('admin.category.index') }}">
+            <a href="{{ route('admin.shop.index') }}">
                 <div class="parent-icon"><i class='bx bx-cookie'></i></div>
                 <div class="menu-title">Shop</div>
             </a>
